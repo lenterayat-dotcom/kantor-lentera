@@ -199,19 +199,41 @@
    "u": 1796721670446
   }
  ],
- "ide": [],
+ "ide": [
+  {
+   "id": 22,
+   "teks": "Sapi: kebanyakan nanya. Hook: \"Tinggal sembelih sapi. Mereka malah nanya tiga kali.\" Mereka menanyakan jenisnya, warnanya, lalu minta penjelasan lagi (2:68-70), sampai di akhir nyaris tidak jadi dilaksanakan (2:71). Lucunya relatable: ribet sendiri gara-gara kebanyakan tanya. Ayat sudah diperiksa terjemahannya.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796722556388
+  },
+  {
+   "id": 21,
+   "teks": "Burung telat absen. Hook: \"Burung ini telat absen. Alasannya bikin Sulaiman diam.\" Hud-hud tidak terlihat saat dicek (27:20), lalu datang membawa \"aku tahu sesuatu yang belum engkau ketahui\" dari negeri Saba (27:22). Lucunya: alasan telat paling berbobot yang pernah ada. Ayat sudah diperiksa terjemahannya.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796722556388
+  },
+  {
+   "id": 20,
+   "teks": "Semut yang bikin Sulaiman ketawa. Hook: \"Seekor semut bikin Sulaiman tertawa.\" Semut itu teriak ke temannya supaya masuk sarang sebelum diinjak pasukan, dan Sulaiman tersenyum lalu tertawa (27:18-19). Lucunya: semut yang kerjanya kayak pengumuman ketua RT, dan reaksi manusia paling berkuasa di zamannya. Ayat sudah diperiksa terjemahannya di quran.com.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796722556388
+  }
+ ],
  "hasil": [],
  "perintah": [
   {
    "id": 19,
    "teks": "Ide short lucu",
    "dibuat": "2026-12-08",
-   "status": "baru",
-   "balasan": "",
-   "u": 1796722258335
+   "status": "selesai",
+   "balasan": "Kirana kasih 3 calon ide Short lucu, semuanya sudah ada di tab Ide: (1) semut yang bikin Sulaiman tertawa, (2) burung hud-hud telat absen tapi alasannya berbobot, (3) sapi Bani Israil, kebanyakan nanya sampai nyaris tidak jadi. Rekomendasi saya yang no. 2 (hook paling konkret, tempo cepat, tanpa kuis). Humor di sini tertawa bersama kisahnya, bukan menertawakan ayat atau tokohnya. Mau lanjut jadi naskah? Tinggal ketik di Perintah: \"tulis naskah ide hud-hud\".",
+   "u": 1796722556388
   }
  ],
- "next": 20,
+ "next": 23,
  "stage": 6,
- "updated": 1796722258336
+ "updated": 1796722556388
 }
