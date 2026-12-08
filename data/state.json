@@ -201,6 +201,34 @@
  ],
  "ide": [
   {
+   "id": 27,
+   "teks": "Baju yang mengembalikan penglihatan. Hook: \"Satu baju. Mata yang buta jadi melihat.\" Gamis Yusuf dilemparkan ke wajah ayahnya, penglihatannya kembali (12:93-96), padahal ayahnya sudah mencium baunya dari jauh. Visual: baju sebagai kain cahaya, tanpa wajah. Menyentuh mukjizat, beri 🔶 pada penjelasan mekanismenya. Terjemahan belum sempat diperiksa di sumber (quran.com tidak terjangkau di sesi ini); cek dulu sebelum jadi naskah.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796725758177
+  },
+  {
+   "id": 26,
+   "teks": "Ikan yang hilang di jalan. Hook: \"Ikan bekal itu hidup lagi, lalu lenyap ke laut.\" Musa dan muridnya baru sadar setelah lewat jauh; ikan itu penanda tempat bertemu hamba yang saleh (18:61-64). Misteri: kenapa ikan jadi petunjuk? Visual: ikan garis emas, jejak air. Hati-hati rincian riwayat israiliyyat soal lokasi; pakai hanya yang ada di ayat. Terjemahan belum sempat diperiksa di sumber (quran.com tidak terjangkau di sesi ini); cek dulu sebelum jadi naskah.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796725758177
+  },
+  {
+   "id": 25,
+   "teks": "Kunci yang beratnya tak tertanggungkan. Hook: \"Kuncinya saja harus dipikul sekelompok orang kuat.\" Perbendaharaan Qarun begitu banyak sampai kunci-kuncinya memberatkan rombongan yang kuat (28:76). Visual konkret: rantai kunci emas yang menekan layar. Aha ke makna kata mafatih/ la-tanuu'u. Terjemahan belum sempat diperiksa di sumber (quran.com tidak terjangkau di sesi ini); cek dulu sebelum jadi naskah.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796725758177
+  },
+  {
+   "id": 24,
+   "teks": "Tongkat yang dimakan rayap. Hook: \"Ia sudah wafat. Tak ada yang tahu, sampai tongkatnya dimakan rayap.\" Sulaiman wafat sambil bertumpu pada tongkatnya; baru ketahuan setelah tongkat itu dimakan rayap (34:14). Misterinya konkret: satu benda kecil membuka rahasia besar. Catatan: Sulaiman baru dipakai di Q12, jadi Aha-nya jangan mekanisme #6. Menyentuh jin, jadi visual tanpa sosok jin dan beri 🔶. Terjemahan belum sempat diperiksa di sumber (quran.com tidak terjangkau di sesi ini); cek dulu sebelum jadi naskah.",
+   "dibuat": "2026-12-08",
+   "dari": "Kirana",
+   "u": 1796725758177
+  },
+  {
    "id": 22,
    "teks": "Sapi: kebanyakan nanya. Hook: \"Tinggal sembelih sapi. Mereka malah nanya tiga kali.\" Mereka menanyakan jenisnya, warnanya, lalu minta penjelasan lagi (2:68-70), sampai di akhir nyaris tidak jadi dilaksanakan (2:71). Lucunya relatable: ribet sendiri gara-gara kebanyakan tanya. Ayat sudah diperiksa terjemahannya.",
    "dibuat": "2026-12-08",
@@ -228,9 +256,9 @@
    "id": 23,
    "teks": "Coba kalau ide short yg misteri, berikan beberapa",
    "dibuat": "2026-12-08",
-   "status": "baru",
-   "balasan": "",
-   "u": 1796722693537
+   "status": "selesai",
+   "balasan": "Kirana kasih 4 ide Short misteri, semuanya hook dari benda konkret, sudah masuk tab Ide: (1) tongkat Sulaiman yang dimakan rayap, (2) kunci Qarun yang dipikul rombongan kuat, (3) ikan bekal Musa yang lenyap ke laut, (4) baju Yusuf yang mengembalikan penglihatan. Sudah disaring dengan jejak pola: hook bukan \"dua…\", bukan hitungan seperti Q13, Aha jangan #5/#6/#1 beruntun. Rekomendasi saya no. 1 (misterinya paling kuat dan jawabannya bisa dibuka di detik ±15). Jujur ya: terjemahan ayatnya belum bisa saya cek langsung di quran.com karena sesi ini tidak bisa menjangkau situsnya, jadi semua masih BELUM TERVERIFIKASI dan perlu dicek sebelum jadi naskah. Mau lanjut? Ketik \"tulis naskah ide tongkat Sulaiman\" atau bahas di chat Claude.",
+   "u": 1796725758177
   },
   {
    "id": 19,
@@ -241,7 +269,7 @@
    "u": 1796722556388
   }
  ],
- "next": 24,
+ "next": 28,
  "stage": 6,
- "updated": 1796722693538
+ "updated": 1796725758177
 }
