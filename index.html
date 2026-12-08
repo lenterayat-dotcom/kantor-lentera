@@ -54,10 +54,10 @@ input[type=range]{width:100%;accent-color:var(--green)}
 </style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#2d4a3d"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png"></head><body>
 <header><div><h1>Kantor Lentera Ayat</h1><p>Simulasi rumah-kantor dari pagi sampai malam. Klik ruangan untuk merasakan suasananya, klik karakter untuk melihat potret dan kegiatannya.</p></div>
 <div class="ctl"><button id="bPause" aria-pressed="false">Jeda</button><button class="sp" data-s="1" aria-pressed="true">1x</button><button class="sp" data-s="2" aria-pressed="false">2x</button><button class="sp" data-s="4" aria-pressed="false">4x</button></div></header>
-<nav class="tabs" id="tabs"><button data-v="kantor" aria-pressed="true">Kantor</button><button data-v="naskah" aria-pressed="false">Naskah</button><button data-v="ide" aria-pressed="false">Ide</button><button data-v="hasil" aria-pressed="false">Hasil</button><button data-v="set" aria-pressed="false">Setelan</button></nav><div id="sync"></div>
+<nav class="tabs" id="tabs"><button data-v="kantor" aria-pressed="true">Kantor</button><button data-v="naskah" aria-pressed="false">Naskah</button><button data-v="ide" aria-pressed="false">Ide</button><button data-v="prm" aria-pressed="false">Perintah</button><button data-v="hasil" aria-pressed="false">Hasil</button><button data-v="set" aria-pressed="false">Setelan</button></nav><div id="sync"></div>
 <section class="view" id="v-naskah" hidden><h2>Naskah</h2><div id="nlist"></div><div id="nview" class="md card" hidden></div></section>
 <section class="view" id="v-ide" hidden><h2>Kotak ide</h2><p class="st">Tulis ide, pertanyaan, atau arahan. Kirana dan tim membacanya saat kamu minta di chat Claude, atau jadikan tugas langsung.</p><textarea id="itext" rows="4" placeholder="Ketik idemu di sini"></textarea><button id="isave">Simpan ide</button><div id="ilist"></div></section>
-<section class="view" id="v-hasil" hidden><h2>Hasil jadi</h2><p class="st">Video, paket upload, dan file yang sudah lolos persetujuanmu.</p><div id="hlist"></div></section>
+<section class="view" id="v-prm" hidden><h2>Perintah ke tim</h2><p class="st">Ketik perintah, misalnya "cari 3 ide Short baru" atau "tulis naskah dari ide nomor 2". Perintah masuk antrean dan dikerjakan Claude secara berkala; jawabannya muncul di bawah perintahnya. Keputusan 🔶 tetap menunggu ACC-mu.</p><textarea id="ptext" rows="4" placeholder="Ketik perintahmu di sini"></textarea><button id="psave">Kirim perintah</button><div id="plist"></div></section><section class="view" id="v-hasil" hidden><h2>Hasil jadi</h2><p class="st">Video, paket upload, dan file yang sudah lolos persetujuanmu.</p><div id="hlist"></div></section>
 <section class="view" id="v-set" hidden><h2>Setelan sinkron</h2><p class="st">Isi supaya perubahan dari hp ikut tersimpan ke repo GitHub dan terbaca oleh Claude. Kosongkan bila hanya ingin menyimpan di perangkat ini. Pakai token GitHub fine-grained yang hanya boleh Contents: read and write pada satu repo ini, dan jangan dibagikan.</p><input type="text" id="cOwner" placeholder="Pemilik repo GitHub (akun)"><input type="text" id="cRepo" placeholder="Nama repo"><input type="text" id="cBranch" placeholder="Branch (main)"><input type="password" id="cToken" placeholder="Token GitHub"><div class="ptr" style="display:flex;gap:8px"><button id="cSave">Simpan setelan</button><button id="cTest">Tes koneksi</button></div><p class="st" id="cMsg"></p></section>
 <main id="v-kantor"><div class="stage"><canvas id="cv" aria-label="Denah kantor rumah dari atas dengan delapan karakter bergerak"></canvas></div>
 <div class="side">
@@ -618,7 +618,7 @@ buildBG();buildNav();initChars();buildUI();setInterval(slow,500);slow();requestA
 <script>
 (function(){
 var LK='lentera_state_v1',CK='lentera_cfg_v1';
-var SEED={next:1,tugas:[],ide:[],hasil:[],stage:null,updated:0};
+var SEED={next:1,tugas:[],ide:[],hasil:[],perintah:[],stage:null,updated:0};
 var S=SEED,cfg={},pushT=null,lastRemote=0;
 function ls(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
 function ss(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
@@ -631,9 +631,9 @@ function $(i){return document.getElementById(i)}
 function today(){return new Date().toISOString().slice(0,10)}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function setSync(t){$('sync').textContent=t}
-function normalize(x){x=x||{};x.tugas=x.tugas||[];x.ide=x.ide||[];x.hasil=x.hasil||[];x.next=x.next||1;x.updated=x.updated||0;if(x.stage===undefined)x.stage=null;return x}
+function normalize(x){x=x||{};x.tugas=x.tugas||[];x.ide=x.ide||[];x.hasil=x.hasil||[];x.perintah=x.perintah||[];x.next=x.next||1;x.updated=x.updated||0;if(x.stage===undefined)x.stage=null;return x}
 function mergeList(a,b){var m={};(a||[]).concat(b||[]).forEach(function(t){var o=m[t.id];if(!o||(t.u||0)>(o.u||0))m[t.id]=t});return Object.keys(m).map(function(k){return m[k]}).sort(function(x,y){return y.id-x.id})}
-function merge(local,remote){remote=normalize(remote);local=normalize(local);var r={tugas:mergeList(local.tugas,remote.tugas),ide:mergeList(local.ide,remote.ide),hasil:mergeList(local.hasil,remote.hasil)};
+function merge(local,remote){remote=normalize(remote);local=normalize(local);var r={tugas:mergeList(local.tugas,remote.tugas),ide:mergeList(local.ide,remote.ide),hasil:mergeList(local.hasil,remote.hasil),perintah:mergeList(local.perintah,remote.perintah)};
  r.next=Math.max(local.next,remote.next,r.tugas.reduce(function(a,t){return Math.max(a,t.id+1)},1));
  var win=local.updated>remote.updated?local:remote;r.stage=win.stage;r.updated=Math.max(local.updated,remote.updated);return r}
 function applyStage(){window.PT_HOLD=S.stage==null?null:S.stage;if(S.stage!=null){PIPE.stage=S.stage;PIPE.t=99}}
@@ -699,7 +699,10 @@ async function loadNaskah(){try{var r=await fetch('data/naskah/index.json?t='+Da
 function renderAll(){
  $('ilist').innerHTML=S.ide.map(function(i){return'<div class="card">'+esc(i.teks)+'<small>'+esc(i.dibuat)+(i.tugas?' · jadi tugas':'')+'</small>'+(i.tugas?'':'<button data-i="'+i.id+'">Jadikan tugas untuk Kirana</button>')+'</div>'}).join('')||'<p class="st">Belum ada ide.</p>';
  $('ilist').querySelectorAll('button').forEach(function(b){b.onclick=function(){var i=S.ide.filter(function(x){return x.id==b.dataset.i})[0];if(!i)return;i.tugas=1;touch(i);var t={id:S.next++,judul:'Kembangkan ide: '+i.teks.slice(0,80),peran:'Pemantik Ide',prio:'Normal',deadline:'',status:'menunggu',catatan:'',dibuat:today()};touch(t);S.tugas.unshift(t);commit()}});
+ var PL={baru:'Menunggu dikerjakan',dikerjakan:'Sedang dikerjakan',selesai:'Selesai'};
+ $('plist').innerHTML=S.perintah.map(function(c){return'<div class="card"><b>'+esc(c.teks)+'</b><small>'+esc(c.dibuat)+' · '+esc(PL[c.status]||c.status)+'</small>'+(c.balasan?'<p>'+esc(c.balasan)+'</p>':'')+'</div>'}).join('')||'<p class="st">Belum ada perintah.</p>';
  $('hlist').innerHTML=S.hasil.map(function(h){return'<div class="card"><b>'+esc(h.judul)+'</b><small>'+esc(h.status||'')+' · '+esc(h.tanggal||'')+'</small>'+(h.url?'<a href="'+esc(h.url)+'" target="_blank" rel="noopener">Buka</a>':'')+(h.catatan?'<p>'+esc(h.catatan)+'</p>':'')+'</div>'}).join('')||'<p class="st">Belum ada hasil jadi. Video yang lolos ACC-mu akan muncul di sini.</p>'}
+$('psave').onclick=function(){var v=$('ptext').value.trim();if(!v)return;var c={id:S.next++,teks:v,dibuat:today(),status:'baru',balasan:''};touch(c);S.perintah.unshift(c);$('ptext').value='';renderAll();save()};
 $('isave').onclick=function(){var v=$('itext').value.trim();if(!v)return;var i={id:S.next++,teks:v,dibuat:today(),dari:'Pemilik'};touch(i);S.ide.unshift(i);$('itext').value='';renderAll();save()};
 /* ---- setelan ---- */
 $('cOwner').value=cfg.owner||'';$('cRepo').value=cfg.repo||'';$('cBranch').value=cfg.branch||'';
@@ -707,7 +710,7 @@ $('cSave').onclick=function(){cfg={owner:$('cOwner').value.trim(),repo:$('cRepo'
 $('cTest').onclick=async function(){if(!hasCfg()){$('cMsg').textContent='Lengkapi pemilik, repo, dan token dulu.';return}$('cMsg').textContent='Menguji…';try{var r=await api('data/state.json');$('cMsg').textContent=r.ok?'Terhubung. Perubahan dari hp akan masuk ke repo.':r.status===404?'Repo terbaca, tapi data/state.json belum ada. Simpan satu perubahan untuk membuatnya.':'Gagal ('+r.status+'). Cek token dan nama repo.'}catch(e){$('cMsg').textContent='Tidak ada koneksi.'}};
 /* ---- tab ---- */
 document.querySelectorAll('#tabs button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#tabs button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
- ['kantor','naskah','ide','hasil','set'].forEach(function(v){var e=$('v-'+v);if(e)e.hidden=v!==b.dataset.v});if(b.dataset.v==='naskah')loadNaskah()}});
+ ['kantor','naskah','ide','prm','hasil','set'].forEach(function(v){var e=$('v-'+v);if(e)e.hidden=v!==b.dataset.v});if(b.dataset.v==='naskah')loadNaskah()}});
 /* ---- mulai ---- */
 S=normalize(ls(LK)||SEED);render();applyStage();applyBoard();renderAll();
 pull().then(function(){if(!ls(LK)){ss(LK,S)}});
