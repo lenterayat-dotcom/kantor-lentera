@@ -201,8 +201,17 @@
  ],
  "ide": [],
  "hasil": [],
- "next": 19,
+ "perintah": [
+  {
+   "id": 19,
+   "teks": "Ide short lucu",
+   "dibuat": "2026-12-08",
+   "status": "baru",
+   "balasan": "",
+   "u": 1796722258335
+  }
+ ],
+ "next": 20,
  "stage": 6,
- "updated": 1796721670448,
- "perintah": []
+ "updated": 1796722258336
 }
