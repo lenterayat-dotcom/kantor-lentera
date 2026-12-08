@@ -1,0 +1,207 @@
+{
+ "next": 19,
+ "tugas": [
+  {
+   "id": 17,
+   "judul": "Pemantik Ide (Kirana) masuk tim dan kantor",
+   "peran": "Pemantik Ide",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "Berburu percik: ide topik dan sudut baru, disaring dengan jejak pola, lalu tiga calon Pertanyaan Inti diserahkan ke Penulis.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 18,
+   "judul": "Masukkan Pemantik Ide ke runbook sebagai tahap sebelum Pertanyaan Inti",
+   "peran": "Penulis",
+   "status": "menunggu",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "Menunggu persetujuanmu atas peran dan batasnya.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 15,
+   "judul": "ACC 🔶 naskah T1 Tanah yang Bergerak Lebih Dulu (uji coba tim)",
+   "peran": "Pemilik channel",
+   "status": "review",
+   "prio": "Tinggi",
+   "deadline": "",
+   "catatan": "Naskah di Project: naskah-t1-short-tanah-bergerak. Kartu Review: Merah 0, Kuning 7. Butir 🔶: 1.1 sampai 1.3, plus urutan tiga tahap dan kata 'air yang sama'. TTS ditahan sampai ACC.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 16,
+   "judul": "Naskah T1 selesai lewat Pemeriksa Selera (8b) dan Pemeriksa Naskah (8a)",
+   "peran": "Pemeriksa Naskah",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "6 temuan selera diperbaiki. Jilid dan halaman Ibnu Katsir belum dibuka di Syamilah.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 14,
+   "judul": "Tinjau runbook v1.4 dan hapus v1.3 bila setuju",
+   "peran": "Pemilik channel",
+   "status": "review",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "v1.3 belum dihapus. Cukup bilang iya bila v1.4 sudah oke.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 10,
+   "judul": "Uji Pemeriksa Selera pada naskah Q13 (laut terbelah)",
+   "peran": "Pemeriksa Selera",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "Temuan: kuis \"Berapa belahan?\", lompatan ke mata air, renungan abstrak, kata kurang akrab, 36 dtk, komposisi lembar kaca berulang.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 11,
+   "judul": "Pemeriksa Selera dan SEO masuk runbook v1.4 (butir 8b dan 6a)",
+   "peran": "Penulis",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "Disetujui Syauqi 8 Des. File: runbook v1.4 di Project; v1.3 disimpan.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 12,
+   "judul": "Cocokkan temuan Pemeriksa Selera dengan komentarmu yang asli",
+   "peran": "Pemilik channel",
+   "status": "menunggu",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "Bahan kalibrasi profil selera.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 13,
+   "judul": "Kantor isometrik bergerak di atas papan",
+   "peran": "Penulis",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 1,
+   "judul": "Putuskan: pola khatam tidak dipakai di latar (aturan 11.1 runbook v1.3)",
+   "peran": "Pemilik channel",
+   "status": "review",
+   "prio": "Tinggi",
+   "deadline": "",
+   "catatan": "Sudah kamu putuskan sebelumnya tetapi belum tercatat di runbook. ACC bila setuju, Revisi bila mau dicabut.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 2,
+   "judul": "Uji coba pra-review naskah (8a) pada video berikutnya",
+   "peran": "Pemeriksa Naskah",
+   "status": "menunggu",
+   "prio": "Tinggi",
+   "deadline": "",
+   "catatan": "Hasilnya satu Kartu Review: Merah, Kuning, Hijau.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 3,
+   "judul": "Uji coba pra-review video (12.4) pada video berikutnya",
+   "peran": "Pemeriksa Visual",
+   "status": "menunggu",
+   "prio": "Tinggi",
+   "deadline": "",
+   "catatan": "Melaporkan teks bertumpuk, adegan diam lebih dari 3-5 detik, harakat, getar, dan khatam, lengkap dengan timestamp.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 4,
+   "judul": "Kalibrasi Kartu Review setelah 3 video",
+   "peran": "Pemilik channel",
+   "status": "menunggu",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "Bandingkan temuan pemeriksa dengan koreksimu, lalu sesuaikan ambang Kuning dan Merah.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 5,
+   "judul": "Rencana 30 hari Instagram @lentera_ayat_ mulai 9 Des 2026",
+   "peran": "Penjadwal",
+   "status": "menunggu",
+   "prio": "Normal",
+   "deadline": "9 Des",
+   "catatan": "Semua posting menunggu persetujuanmu.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 6,
+   "judul": "Rapikan penyebutan runbook v1.2 di dokumen lama",
+   "peran": "Penulis",
+   "status": "menunggu",
+   "prio": "Rendah",
+   "deadline": "",
+   "catatan": "Hanya teks penyebutan, tidak ada yang rusak.",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 7,
+   "judul": "Susun pembagian peran tim AI",
+   "peran": "Penulis",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 8,
+   "judul": "Runbook v1.3 dengan pra-review naskah dan video",
+   "peran": "Penulis",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "",
+   "dibuat": "2026-12-08",
+   "u": 0
+  },
+  {
+   "id": 9,
+   "judul": "Papan Kantor Lentera",
+   "peran": "Penulis",
+   "status": "selesai",
+   "prio": "Normal",
+   "deadline": "",
+   "catatan": "",
+   "dibuat": "2026-12-08",
+   "u": 0
+  }
+ ],
+ "stage": 6,
+ "updated": 1796719689000,
+ "ide": [],
+ "hasil": []
+}
